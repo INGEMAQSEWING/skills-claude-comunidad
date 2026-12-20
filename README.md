@@ -24,3 +24,7 @@ Luego pídele el trabajo con tus palabras. Por ejemplo: «hazme el repuesto de e
 - En `pieza-3d`, mide con calibrador lo que encaja. Una pieza impresa no reemplaza una pieza de seguridad.
 - Las fuentes y licencias consultadas para SketchUp están en `sketchup-experto/referencias/fuentes.md`.
 - Son proyectos independientes, sin relación con Corel, Trimble, Blender ni las redes sociales mencionadas.
+
+## Licencia
+
+[MIT](LICENSE) © 2026 EDWIN CNC. Puedes usarlas, modificarlas y compartirlas conservando el aviso de licencia. Se entregan sin garantía.
