@@ -1,0 +1,36 @@
+# Revisión automática con RuboCop + rubocop-sketchup (MIT).
+# Solo sirve si hay Ruby instalado en el PC (hoy NO lo hay):
+#   gem install rubocop rubocop-sketchup
+#   rubocop        (desde esta carpeta)
+# Basado en la configuración de ejemplo de github.com/SketchUp/sketchup-extension-vscode-project.
+#
+# OJO: las versiones nuevas de rubocop-sketchup usan "plugins:"; si una versión
+# vieja se queja, cambiar "plugins:" por "require:".
+
+plugins:
+  - rubocop-sketchup
+
+AllCops:
+  DisabledByDefault: true      # solo las reglas de SketchUp
+  DisplayCopNames: true
+  DisplayStyleGuide: true
+  CacheRootDirectory: .rubocop_cache
+  Exclude:
+    - tests/**/*
+  SketchUp:
+    SourcePath: .
+    TargetSketchUpVersion: 2017
+    Exclude:
+      - tests/**/*
+  TargetRubyVersion: 2.2       # SketchUp 2017 trae Ruby 2.2.4 (cambiar a 3.2 para 2024+)
+
+SketchupDeprecations:
+  Enabled: true
+SketchupPerformance:
+  Enabled: true
+SketchupRequirements:
+  Enabled: true
+SketchupSuggestions:
+  Enabled: true
+SketchupBugs:
+  Enabled: true
